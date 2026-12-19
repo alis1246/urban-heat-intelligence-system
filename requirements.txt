@@ -1,0 +1,22 @@
+# Core data analysis
+numpy
+pandas
+scipy
+
+# Data acquisition
+requests
+python-dotenv
+
+# Database connectivity
+sqlalchemy
+psycopg2-binary
+
+# Data visualization
+matplotlib
+seaborn
+
+# Machine learning
+scikit-learn
+
+# Excel support
+openpyxl
